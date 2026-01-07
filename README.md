@@ -1,16 +1,13 @@
-## Hi there 👋
+# Feliphe Alves — Senior Java Backend Engineer
 
-<!--
-**feliphealves/feliphealves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud-Native Java Backend focado em sistemas distribuídos, APIs críticas e engenharia de confiabilidade.
+Stack alvo: Java 21 • Spring Boot 3 • Kafka • AWS • Kubernetes • Terraform • Observability (OpenTelemetry).
+Interesses: performance (p95/p99), event-driven, CI/CD e arquitetura pragmática.
 
-Here are some ideas to get you started:
+📎 LinkedIn: https://www.linkedin.com/in/SEU-LINK/
+✉️ Email: seuemail@dominio.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Now building (em andamento)
+- Event-driven core (Kafka) com resiliência e idempotência
+- IaC de ambiente (Terraform) + deploy em Kubernetes
+- Observability by default (traces/metrics/logs) com OpenTelemetry

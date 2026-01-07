@@ -4,8 +4,8 @@ Cloud-Native Java Backend focado em sistemas distribuídos, APIs críticas e eng
 Stack alvo: Java 21 • Spring Boot 3 • Kafka • AWS • Kubernetes • Terraform • Observability (OpenTelemetry).
 Interesses: performance (p95/p99), event-driven, CI/CD e arquitetura pragmática.
 
-📎 LinkedIn: https://www.linkedin.com/in/SEU-LINK/
-✉️ Email: seuemail@dominio.com
+📎 LinkedIn: https://www.linkedin.com/in/feliphe-alves
+✉️ Email: felipheaffonso@gmail.com
 
 ## Now building (em andamento)
 - Event-driven core (Kafka) com resiliência e idempotência
